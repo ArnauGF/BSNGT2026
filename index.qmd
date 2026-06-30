@@ -9,7 +9,7 @@ format:
     menu: false
 ---
 
-## { data-state="cover-slide" data-background-image="images/oslo_cover.png" data-background-size="cover" visibility="uncounted"}
+## { data-state="cover-slide" data-background-image="images/biost_cover1.png" data-background-size="cover" visibility="uncounted"}
 
 ## Motivation 
 
@@ -369,7 +369,7 @@ $$\scriptsize\begin{split}
 
 
 
-## { data-state="cover-slide" data-background-image="images/oslo_contra.png" data-background-size="cover" visibility="uncounted"}
+## { data-state="cover-slide" data-background-image="images/biost_cover2.png" data-background-size="cover" visibility="uncounted"}
 
 
 ## Challenges of the data {visibility="uncounted"}
