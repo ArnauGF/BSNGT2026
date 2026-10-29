@@ -11,7 +11,7 @@ format:
 
 ## { data-state="cover-slide" data-background-image="images/biost_cover1.png" data-background-size="cover" visibility="uncounted"}
 
-## Motivation 
+## Motivation for the work
 
 <div style="position:absolute; top:12%; left:0%;" class="fragment fade-out">
   - [Evaluate dynamic predictions]{style="color:#ba1732;"} of imminent delivery ([7 days]{style="color:#ba1732;"}) in pregnancies complicated by early-onset fetal growth restriction.
